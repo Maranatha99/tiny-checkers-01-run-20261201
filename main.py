@@ -16,7 +16,7 @@ def V(b):
   elif p==2:t+=170+K[i];c+=1
   elif p==-1:t-=100+M[31-i];c+=1
   elif p==-2:t-=170+K[31-i];c+=1
- return t+t*max(0,12-c)*3//100
+ return t+t*max(0,12-c)*4//100
 def C(b,s,i,p,o):
  a=b[i];g=range(4)if abs(a)==2 else range(2)if s>0 else range(2,4);j=0
  for d in g:
